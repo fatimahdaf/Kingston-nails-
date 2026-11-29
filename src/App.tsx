@@ -22,15 +22,18 @@ const shop = {
 { value: '500+', label: 'Happy Clients' },
   ],
   reviews: [
-    { quote: 'Absolutely love my BIAB nails every time. The attention to detail is amazing.',
+    [
+      quote: 'Absolutely love my BIAB nails every time. The attention to detail is amazing.',
     name: 'Sarah M.',
     detail: 'Regular Client'
-  }
-    {  quote: 'Beautiful salon and fantastic service. My nails always look perfect.',
+  ]
+    [ 
+  quote: 'Beautiful salon and fantastic service. My nails always look perfect.',
     name: 'Emma R.',
     detail: 'Kingston upon Thames'
   ],
-    {  quote: 'The best nail salon experience I have had. Friendly team and gorgeous results.',
+    [ 
+      quote: 'The best nail salon experience I have had. Friendly team and gorgeous results.',
     name: 'Jessica T.',
     detail: 'Returning Customer'
   ],

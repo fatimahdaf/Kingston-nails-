@@ -2,10 +2,10 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, Clock3, Instagram, MapPin, Menu, Phone, Scissors, X } from 'lucide-react';
 
 const shop = {
-  name: 'Kingston Cuts',
-  tagline: 'Barbering, considered',
+  name: 'Kingston Nails',
+  tagline: 'Luxury Nails & Beauty',
   location: 'Kingston upon Thames, Surrey',
-  address: 'Kingston upon Thames, KT1',
+  address: '58 Eden Street, Kingston upon Thames, KT1 1EF',
   phone: '+442079460821',
   phoneDisplay: '020 7946 0821',
   mapQuery: 'Kingston upon Thames, Surrey',
@@ -18,23 +18,31 @@ const shop = {
   socials: [{ label: 'Instagram', href: 'https://www.instagram.com/' }],
   stats: [
     { value: '10+', label: 'Years Experience' },
-    { value: '2,500+', label: 'Haircuts Completed' },
-    { value: '450+', label: 'Five-Star Reviews' },
+{ value: '5,000+', label: 'Treatments Completed' },
+{ value: '500+', label: 'Happy Clients' },
   ],
   reviews: [
-    { quote: 'The best cut I’ve had in years. No rushing, no fuss — just real care and a barber who listens.', name: 'Oliver M.', detail: 'A regular since 2022' },
-    { quote: 'A brilliant little shop. The attention to detail is something else, and you leave feeling ten feet tall.', name: 'Daniel R.', detail: 'Kingston upon Thames' },
-    { quote: 'More than a haircut. Good conversation, a proper coffee, and the sharpest fade in town.', name: 'Marcus T.', detail: 'A regular since 2021' },
-  ],
+    { quote: 'Absolutely love my BIAB nails every time. The attention to detail is amazing.',
+    name: 'Sarah M.',
+    detail: 'Regular Client'
+  }
+    {  quote: 'Beautiful salon and fantastic service. My nails always look perfect.',
+    name: 'Emma R.',
+    detail: 'Kingston upon Thames'
+  },
+    {  quote: 'The best nail salon experience I have had. Friendly team and gorgeous results.',
+    name: 'Jessica T.',
+    detail: 'Returning Customer'
+  },
 };
 
 const services = [
-  { name: 'The Kingston Cut', desc: 'A considered cut, finished to suit you.', time: '45 min', price: '£32' },
-  { name: 'Cut & Beard', desc: 'A sharp cut, beard shape and hot towel finish.', time: '60 min', price: '£45' },
-  { name: 'Beard Sculpt', desc: 'Precision shaping, line-up and a warm towel.', time: '30 min', price: '£24' },
-  { name: 'Skin Fade', desc: 'A clean, seamless fade with detail work.', time: '50 min', price: '£36' },
-  { name: 'The Full House', desc: 'Cut, beard sculpt and a little time to reset.', time: '75 min', price: '£55' },
-  { name: 'Young Gent', desc: 'A proper cut for the next generation.', time: '30 min', price: '£22' },
+  { name: 'BIAB Nails', desc: 'Strengthening and beautifying natural nails.', time: '60 min', price: '£35' },
+  { name: 'Gel Manicure', desc: 'Long-lasting glossy finish.', time: '45 min', price: '£30' },
+  { name: 'Acrylic Extensions', desc: 'Elegant length and shape.', time: '75 min', price: '£45' },
+  { name: 'Nail Art', desc: 'Creative custom nail designs.', time: '30 min', price: '£10+' },
+  { name: 'Luxury Pedicure', desc: 'Relaxing treatment for beautiful feet.', time: '60 min', price: '£40' },
+  { name: 'Gel Removal', desc: 'Safe professional removal.', time: '20 min', price: '£10' },
 ];
 
 const navItems = [
@@ -110,13 +118,13 @@ function App() {
 
       <main id="main-content">
         <section id="top" className="relative -mt-[76px] flex min-h-[760px] items-end bg-[#15130f] pt-28 sm:min-h-[820px] lg:min-h-[860px]">
-          <div className="absolute inset-0 bg-cover bg-[center_42%]" role="img" aria-label="Barber at work in the warm, intimate Kingston Cuts shop" style={{ backgroundImage: "url('/kingston-hero.jpg')" }} />
+          <div className="absolute inset-0 bg-cover bg-[center_42%]" role="img" aria-label="Barber at work in the warm, intimate Kingston Nails shop" style={{ backgroundImage: "url('/kingston-hero.jpg')" }} />
           <div className="absolute inset-0 bg-gradient-to-r from-[#171511] via-[#171511]/85 to-[#171511]/15" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#171511] via-transparent to-[#171511]/55" />
           <div className="relative mx-auto grid w-full max-w-[1400px] grid-cols-1 items-end gap-10 px-5 pb-20 pt-40 sm:px-8 sm:pb-24 lg:grid-cols-[1fr_280px] lg:px-14 lg:pb-28">
             <div className="max-w-[760px]">
               <p className="eyebrow hero-entrance mb-7 flex items-center gap-3"><span className="h-px w-8 shrink-0 bg-[#c7a767]" /> {shop.location} · Est. with care</p>
-              <h1 className="serif hero-entrance-delay text-[clamp(3.7rem,9vw,8rem)] leading-[.92] tracking-[-.045em] text-[#f2ecdf]">A good cut.<br /><em className="font-medium text-[#d8bd84]">A better feeling.</em></h1>
+              <h1 className="serif hero-entrance-delay text-[clamp(3.7rem,9vw,8rem)] leading-[.92] tracking-[-.045em] text-[#f2ecdf]"> Beautiful Nails.<br /><em className="font-medium text-[#d8bd84]">Beautiful Confidence..</em></h1>
               <p className="hero-entrance-late mt-7 max-w-[430px] text-[14px] leading-7 text-[#d5d0c6] sm:text-[15px]">Thoughtful barbering, good conversation and a little time to yourself. Come in as you are. Leave looking like you.</p>
               <div className="hero-entrance-late mt-9 flex flex-wrap gap-3">
                 <a className="btn-gold" data-testid="link-explore-services" href="#services">Explore our services <ArrowRight size={14} /></a>
@@ -145,7 +153,7 @@ function App() {
               <div className="mt-8 h-px w-24 bg-[#a68a54]" />
             </div>
             <div className="reveal max-w-[670px] lg:pt-12">
-              <p className="text-[17px] leading-8 text-[#3b3831] sm:text-[19px]">Kingston Cuts is a neighbourhood barber shop built around a simple idea: getting a haircut should feel as good as looking in the mirror afterwards.</p>
+              <p className="text-[17px] leading-8 text-[#3b3831] sm:text-[19px]">Kingston Nails is a neighbourhood barber shop built around a simple idea: getting a haircut should feel as good as looking in the mirror afterwards.</p>
               <p className="mt-6 text-[14px] leading-7 text-[#686052]">We take our time, get to know the way your hair moves, and make sure the details are right. No conveyor belt, no hard sell — just honest craft in a welcoming chair. Whether you’ve been with us for years or you’re walking through the door for the first time, there’s always room for you here.</p>
               <a className="mt-8 inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.18em] text-[#7d6130] transition-all hover:gap-5" data-testid="link-about-booking" href="#contact">A seat is waiting <ArrowRight size={15} /></a>
             </div>

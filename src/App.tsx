@@ -21,20 +21,23 @@ const shop = {
 { value: '5,000+', label: 'Treatments Completed' },
 { value: '500+', label: 'Happy Clients' },
   ],
-  reviews: [
-    [ quote: 'Absolutely love my BIAB nails every time. The attention to detail is amazing.',
+reviews: [
+  {
+    quote: 'Absolutely love my BIAB nails every time. The attention to detail is amazing.',
     name: 'Sarah M.',
     detail: 'Regular Client'
-  ]
-    [ quote: 'Beautiful salon and fantastic service. My nails always look perfect.',
+  },
+  {
+    quote: 'Beautiful salon and fantastic service. My nails always look perfect.',
     name: 'Emma R.',
     detail: 'Kingston upon Thames'
-  ],
-    [ quote: 'The best nail salon experience I have had. Friendly team and gorgeous results.',
+  },
+  {
+    quote: 'The best nail salon experience I have had. Friendly team and gorgeous results.',
     name: 'Jessica T.',
     detail: 'Returning Customer'
-  ],
-];
+  },
+],
 
 const services = [
   { name: 'BIAB Nails', desc: 'Strengthening and beautifying natural nails.', time: '60 min', price: '£35' },

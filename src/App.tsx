@@ -38,6 +38,7 @@ reviews: [
     detail: 'Returning Customer'
   },
 ],
+};
 
 const services = [
   { name: 'BIAB Nails', desc: 'Strengthening and beautifying natural nails.', time: '60 min', price: '£35' },

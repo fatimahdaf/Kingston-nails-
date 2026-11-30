@@ -209,11 +209,11 @@ function App() {
               <article className="gallery-card reveal overflow-hidden bg-[#fdf6f8]">
                 <div className="grid grid-cols-2">
                   <figure className="relative m-0 overflow-hidden">
-                    <img src="/nails-gallery-1.jpg" alt="Before: grown-out curls and unshaped sideburns before a barber's cut" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-before-cut" loading="lazy" />
+                    <img src="/before nails.jpg" alt="Before: these nails are before the manicure" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-before-cut" loading="lazy" />
                     <figcaption className="absolute bottom-0 left-0 bg-[#2c1f28]/85 px-4 py-3 text-[9px] uppercase tracking-[.2em] text-[#e8dfcd]">Before</figcaption>
                   </figure>
                   <figure className="relative m-0 overflow-hidden border-l border-[#e9e2d5]">
-                    <img src="/nails-gallery-2.jpg" alt="After: clean low fade and textured crop, finished with precise detail" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-after-cut" loading="lazy" />
+                    <img src="/after nails.jpg" alt="After: these are clean and neat after" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-after-cut" loading="lazy" />
                     <figcaption className="absolute bottom-0 left-0 bg-[#2c1f28]/85 px-4 py-3 text-[9px] uppercase tracking-[.2em] text-[#e8dfcd]">After</figcaption>
                   </figure>
                 </div>
@@ -223,7 +223,7 @@ function App() {
               </article>
               <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-1">
                 <figure className="gallery-card reveal relative m-0 min-h-[230px] overflow-hidden bg-[#fdf6f8]">
-                  <img src="/nails-gallery-3.jpg" alt="Barber carefully refining a client's beard with a straight razor" className="gallery-image absolute inset-0 h-full w-full object-cover" data-testid="img-barber-detail" loading="lazy" />
+                  <img src="/nails-hero.jpg" alt="the client is getting a fresh set of nails" className="gallery-image absolute inset-0 h-full w-full object-cover" data-testid="img-barber-detail" loading="lazy" />
                   <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#2c1f28]/90 to-transparent px-5 pb-5 pt-16">
                     <span className="eyebrow">Patient hands</span><span className="serif mt-2 block text-[22px] text-[#f1e9d8]">The details matter.</span>
                   </figcaption>

@@ -17,7 +17,7 @@ const shop = {
   ],
   socials: [{ label: 'Instagram', href: 'https://www.instagram.com/' }],
   stats: [
-    { value: '10+', label: 'Years Experience' },
+   { value: '10+', label: 'Years Experience' },
 { value: '5,000+', label: 'Treatments Completed' },
 { value: '500+', label: 'Happy Clients' },
   ],
@@ -42,11 +42,11 @@ reviews: [
 
 const services = [
   { name: 'BIAB Nails', desc: 'Strengthening and beautifying natural nails.', time: '60 min', price: '£35' },
-  { name: 'Gel Manicure', desc: 'Long-lasting glossy finish.', time: '45 min', price: '£30' },
-  { name: 'Acrylic Extensions', desc: 'Elegant length and shape.', time: '75 min', price: '£45' },
-  { name: 'Nail Art', desc: 'Creative custom nail designs.', time: '30 min', price: '£10+' },
+  { name: 'Gel Manicure', desc: 'Long-lasting glossy finish with luxury care.', time: '45 min', price: '£30' },
+  { name: 'Acrylic Extensions', desc: 'Elegant length and flawless shape.', time: '75 min', price: '£45' },
+  { name: 'Nail Art', desc: 'Creative and custom nail designs.', time: '30 min', price: '£10+' },
   { name: 'Luxury Pedicure', desc: 'Relaxing treatment for beautiful feet.', time: '60 min', price: '£40' },
-  { name: 'Gel Removal', desc: 'Safe professional removal.', time: '20 min', price: '£10' },
+  { name: 'Gel Removal', desc: 'Professional safe removal and nail care.', time: '20 min', price: '£10' },
 ];
 
 const navItems = [
@@ -122,14 +122,14 @@ function App() {
 
       <main id="main-content">
         <section id="top" className="relative -mt-[76px] flex min-h-[760px] items-end bg-[#15130f] pt-28 sm:min-h-[820px] lg:min-h-[860px]">
-          <div className="absolute inset-0 bg-cover bg-[center_42%]" role="img" aria-label="Barber at work in the warm, intimate Kingston Nails shop" style={{ backgroundImage: "url('/kingston-hero.jpg')" }} />
+          <div className="absolute inset-0 bg-cover bg-[center_42%]" role="img" aria-label="Barber at work in the warm, intimate Kingston Nails shop" style={{ backgroundImage: "url('/nails-hero.jpg')" }} />
           <div className="absolute inset-0 bg-gradient-to-r from-[#171511] via-[#171511]/85 to-[#171511]/15" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#171511] via-transparent to-[#171511]/55" />
           <div className="relative mx-auto grid w-full max-w-[1400px] grid-cols-1 items-end gap-10 px-5 pb-20 pt-40 sm:px-8 sm:pb-24 lg:grid-cols-[1fr_280px] lg:px-14 lg:pb-28">
             <div className="max-w-[760px]">
               <p className="eyebrow hero-entrance mb-7 flex items-center gap-3"><span className="h-px w-8 shrink-0 bg-[#c7a767]" /> {shop.location} · Est. with care</p>
               <h1 className="serif hero-entrance-delay text-[clamp(3.7rem,9vw,8rem)] leading-[.92] tracking-[-.045em] text-[#f2ecdf]"> Beautiful Nails.<br /><em className="font-medium text-[#d8bd84]">Beautiful Confidence..</em></h1>
-              <p className="hero-entrance-late mt-7 max-w-[430px] text-[14px] leading-7 text-[#d5d0c6] sm:text-[15px]">Thoughtful barbering, good conversation and a little time to yourself. Come in as you are. Leave looking like you.</p>
+              <p className="hero-entrance-late mt-7 max-w-[430px] text-[14px] leading-7 text-[#d5d0c6] sm:text-[15px]">Luxury manicures, BIAB nails, nail art and pedicures in Kingston upon Thames. Beautiful results, every visit.</p>
               <div className="hero-entrance-late mt-9 flex flex-wrap gap-3">
                 <a className="btn-gold" data-testid="link-explore-services" href="#services">Explore our services <ArrowRight size={14} /></a>
                 <a className="btn-outline" data-testid="link-visit-shop" href="#contact">Come by the shop <ArrowDown size={13} /></a>
@@ -137,7 +137,7 @@ function App() {
             </div>
             <div className="hidden justify-self-end border-l border-[#c7a767]/50 pl-5 pb-1 lg:block">
               <p className="eyebrow mb-3">A neighbourhood original</p>
-              <p className="serif max-w-[205px] text-[22px] leading-[1.3] text-[#ece4d4]">Good hands.<br />Good people.<br />No shortcuts.</p>
+              <p className="serif max-w-[205px] text-[22px] leading-[1.3] text-[#ece4d4]">Luxury care..<br />Beautiful nails..<br />Every visit.</p>
             </div>
           </div>
           <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c7a767]/60 to-transparent" />
@@ -252,7 +252,7 @@ function App() {
           <div className="mx-auto max-w-[1400px] px-5 py-24 sm:px-8 sm:py-32 lg:px-14">
             <div className="reveal flex flex-col justify-between gap-7 sm:flex-row sm:items-end">
               <div><p className="eyebrow !text-[#897044]">04 / Around the neighbourhood</p><h2 className="serif mt-5 text-[clamp(3rem,6vw,5rem)] leading-none tracking-[-.04em]">Word gets around.</h2></div>
-              <p className="serif text-[20px] italic text-[#897044]">A few words from the chair.</p>
+              <p className="serif text-[20px] italic text-[#897044]">What our clients say.</p>
             </div>
             <div className="mt-12 grid gap-4 md:grid-cols-3">
               {shop.reviews.map((review, i) => <article key={review.name} data-testid={`card-review-${i}`} className="reveal flex flex-col border border-[#c7bdad] bg-[#f0eadf] p-6 sm:p-8" style={{ transitionDelay: `${i * 70}ms` }}>
@@ -285,7 +285,7 @@ function App() {
               </div>
               <div className="space-y-10">
                 <div className="border-t border-white/15 pt-7">
-                  <p className="eyebrow">When the chair is open</p>
+                  <p className="eyebrow">When Luxury Treatmentsis open</p>
                   <div className="mt-5">
                     {shop.hours.map(([day, hours]) => <div key={day} className="flex items-center justify-between gap-3 border-b border-white/10 py-4" data-testid={`row-hours-${day.toLowerCase().replaceAll(' ', '-')}`}>
                       <span className="text-[12px] text-[#d6cfc1]">{day}</span><span className="text-right text-[11px] text-[#9e9689]">{hours}</span>
@@ -313,7 +313,7 @@ function App() {
                 </div>
               </div>
             </div>
-            <p className="mt-12 border-t border-white/10 pt-5 text-[9px] leading-5 tracking-[.08em] text-[#8f887c]" data-testid="text-demo-disclaimer">DEMO WEBSITE — Business details, contact information, hours, figures and testimonials shown here are illustrative placeholders, not verified real-world information.</p>
+            <p className="mt-12 border-t border-white/10 pt-5 text-[9px] leading-5 tracking-[.08em] text-[#8f887c]" data-testid="text-demo-disclaimer">Portfolio concept website created by Fatimah. This website is an independent redesign concept and is not affiliated with Kingston Nails. — Business details, contact information, hours, figures and testimonials shown here are illustrative placeholders, not verified real-world information.</p>
           </div>
         </section>
       </main>
@@ -322,7 +322,7 @@ function App() {
         <div className="mx-auto grid max-w-[1400px] gap-7 px-5 py-8 sm:px-8 md:grid-cols-[1fr_1fr_auto] md:items-center lg:px-14">
           <div>
             <a href="#top" className="serif text-[16px] tracking-[.08em] text-[#e9e1d2]" data-testid="link-footer-home">{shop.name.toUpperCase()}</a>
-            <p className="mt-2 text-[9px] uppercase tracking-[.16em] text-[#827b6f]">Good hands. Good people. {shop.location}.</p>
+            <p className="mt-2 text-[9px] uppercase tracking-[.16em] text-[#827b6f]">Luxury care.. Beautiful nails.. {shop.location}.</p>
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <span className="text-[10px] tracking-[.08em] text-[#d6cfc1]" data-testid="text-footer-address">{shop.address}</span>

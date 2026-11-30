@@ -90,10 +90,10 @@ function App() {
   return (
     <div className="grain min-h-[100dvh] overflow-hidden">
       <a href="#main-content" className="skip-link" data-testid="link-skip-content">Skip to content</a>
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-[#2c1f28]/95 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-pink-200 bg-[#fdf6f8]/95 backdrop-blur-md">
         <div className="mx-auto flex h-[76px] max-w-[1400px] items-center justify-between px-3 sm:px-8 lg:px-14">
           <a href="#top" aria-label={`${shop.name} home`} data-testid="link-home" className="group flex min-w-0 items-center gap-2 sm:gap-3">
-            <span className="grid h-8 w-8 shrink-0 place-items-center border border-[#d4a5a5]/70 text-[#e4b7c5] transition-colors group-hover:bg-[#d4a5a5] group-hover:text-[#2c1f28] sm:h-10 sm:w-10"><Scissors size={17} strokeWidth={1.35} /></span>
+            <span className="grid h-8 w-8 shrink-0 place-items-center border border-[#d4a5a5]/70 text-[#e4b7c5] transition-colors group-hover:bg-[#d4a5a5] group-hover:text-[#2c1f28] sm:h-10 sm:w-10"><span>💅</span></span>
             <span className="leading-none">
               <span className="serif block whitespace-nowrap text-[15px] tracking-[.015em] text-[#f1e9d8] max-[379px]:text-[13px] min-[380px]:text-[17px] sm:text-[21px] sm:tracking-[.04em]">{shop.name.toUpperCase()}</span>
               <span className="mt-1.5 block text-[6px] tracking-[.2em] text-[#d4a5a5] max-[379px]:hidden min-[380px]:text-[8px] min-[380px]:tracking-[.28em]">{shop.tagline.toUpperCase()}</span>
@@ -121,7 +121,7 @@ function App() {
       </header>
 
       <main id="main-content">
-        <section id="top" className="relative -mt-[76px] flex min-h-[760px] items-end bg-[#15130f] pt-28 sm:min-h-[820px] lg:min-h-[860px]">
+        <section id="top" className="relative -mt-[76px] flex min-h-[760px] items-end bg-[#fff8fb] pt-28 sm:min-h-[820px] lg:min-h-[860px]">
           <div className="absolute inset-0 bg-cover bg-[center_42%]" role="img" aria-label="Barber at work in the warm, intimate Kingston Nails shop" style={{ backgroundImage: "url('/nails-hero.jpg')" }} />
           <div className="absolute inset-0 bg-gradient-to-r from-[#2c1f28] via-[#2c1f28]/85 to-[#2c1f28]/15" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#2c1f28] via-transparent to-[#2c1f28]/55" />
@@ -153,12 +153,12 @@ function App() {
           <div className="mx-auto grid max-w-[1400px] gap-14 px-5 py-24 sm:px-8 sm:py-32 lg:grid-cols-[.8fr_1.2fr] lg:gap-28 lg:px-14">
             <div className="reveal">
               <p className="eyebrow !text-[#897044]">01 / The shop</p>
-              <h2 className="serif mt-6 max-w-[440px] text-[clamp(2.8rem,5vw,5rem)] leading-[1.02] tracking-[-.04em]">A little slower.<br /><em>A lot sharper.</em></h2>
+              <h2 className="serif mt-6 max-w-[440px] text-[clamp(2.8rem,5vw,5rem)] leading-[1.02] tracking-[-.04em]">Beauty..<br /><em>Elegance.</em></h2>
               <div className="mt-8 h-px w-24 bg-[#a68a54]" />
             </div>
             <div className="reveal max-w-[670px] lg:pt-12">
               <p className="text-[17px] leading-8 text-[#3b3831] sm:text-[19px]">Kingston Nails is a luxury beauty destination built around one idea: beautiful nails and exceptional care every visit.</p>
-              <p className="mt-6 text-[14px] leading-7 text-[#686052]">We take our time, get to know the way your hair moves, and make sure the details are right. No conveyor belt, no hard sell — just honest craft in a welcoming chair. Whether you’ve been with us for years or you’re walking through the door for the first time, there’s always room for you here.</p>
+              <p className="mt-6 text-[14px] leading-7 text-[#686052]">We specialise in BIAB nails, gel manicures, acrylic extensions and luxury pedicures. Every appointment is tailored to you, with careful attention to detail and a relaxing salon experience.</p>
               <a className="mt-8 inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.18em] text-[#7d6130] transition-all hover:gap-5" data-testid="link-about-booking" href="#contact">A seat is waiting <ArrowRight size={15} /></a>
             </div>
           </div>
@@ -177,7 +177,7 @@ function App() {
         <section id="services" className="bg-[#2c1f28]">
           <div className="mx-auto max-w-[1400px] px-5 py-24 sm:px-8 sm:py-32 lg:px-14">
             <div className="reveal flex flex-col justify-between gap-8 border-b border-white/15 pb-10 sm:flex-row sm:items-end">
-              <div><p className="eyebrow">02 / Luxury Treatments</p><h2 className="serif mt-5 text-[clamp(3rem,6vw,5.5rem)] leading-none tracking-[-.04em] text-[#f0e9db]">Beautiful treatments.</h2></div>
+              <div><p className="eyebrow">02 / Luxury Treatments</p><h2 className="serif mt-5 text-[clamp(3rem,6vw,5.5rem)] leading-none tracking-[-.04em] text-[#f0e9db]">luxury treatments.</h2></div>
               <p className="max-w-[310px] text-[13px] leading-6 text-[#aaa394]">Luxury nail treatments designed to leave you feeling confident, polished and beautiful.</p>
             </div>
             <div className="mt-4 grid gap-x-14 md:grid-cols-2">
@@ -202,18 +202,18 @@ function App() {
         <section id="gallery" className="bg-[#e9e2d5] text-[#fdf6f8]">
           <div className="mx-auto max-w-[1400px] px-5 py-24 sm:px-8 sm:py-32 lg:px-14">
             <div className="reveal flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-              <div><p className="eyebrow !text-[#897044]">03 / The work</p><h2 className="serif mt-5 text-[clamp(3rem,6vw,5.2rem)] leading-none tracking-[-.04em]">A closer look.</h2></div>
+              <div><p className="eyebrow !text-[#897044]">03 / The work</p><h2 className="serif mt-5 text-[clamp(3rem,6vw,5.2rem)] leading-none tracking-[-.04em]">Our Gallery.</h2></div>
               <p className="max-w-[330px] text-[13px] leading-6 text-[#686052]">The small details make the whole thing. A few moments from the chair.</p>
             </div>
             <div className="mt-12 grid gap-5 md:grid-cols-[1.1fr_.9fr]">
               <article className="gallery-card reveal overflow-hidden bg-[#fdf6f8]">
                 <div className="grid grid-cols-2">
                   <figure className="relative m-0 overflow-hidden">
-                    <img src="/before-cut.jpg" alt="Before: grown-out curls and unshaped sideburns before a barber's cut" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-before-cut" loading="lazy" />
+                    <img src="/nails-gallery-1.jpg" alt="Before: grown-out curls and unshaped sideburns before a barber's cut" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-before-cut" loading="lazy" />
                     <figcaption className="absolute bottom-0 left-0 bg-[#2c1f28]/85 px-4 py-3 text-[9px] uppercase tracking-[.2em] text-[#e8dfcd]">Before</figcaption>
                   </figure>
                   <figure className="relative m-0 overflow-hidden border-l border-[#e9e2d5]">
-                    <img src="/fresh-cut.jpg" alt="After: clean low fade and textured crop, finished with precise detail" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-after-cut" loading="lazy" />
+                    <img src="/nails-gallery-2.jpg" alt="After: clean low fade and textured crop, finished with precise detail" className="gallery-image h-[330px] w-full object-cover sm:h-[470px]" data-testid="img-after-cut" loading="lazy" />
                     <figcaption className="absolute bottom-0 left-0 bg-[#2c1f28]/85 px-4 py-3 text-[9px] uppercase tracking-[.2em] text-[#e8dfcd]">After</figcaption>
                   </figure>
                 </div>
@@ -223,7 +223,7 @@ function App() {
               </article>
               <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-1">
                 <figure className="gallery-card reveal relative m-0 min-h-[230px] overflow-hidden bg-[#fdf6f8]">
-                  <img src="/barber-detail.jpg" alt="Barber carefully refining a client's beard with a straight razor" className="gallery-image absolute inset-0 h-full w-full object-cover" data-testid="img-barber-detail" loading="lazy" />
+                  <img src="/nails-gallery-3.jpg" alt="Barber carefully refining a client's beard with a straight razor" className="gallery-image absolute inset-0 h-full w-full object-cover" data-testid="img-barber-detail" loading="lazy" />
                   <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#2c1f28]/90 to-transparent px-5 pb-5 pt-16">
                     <span className="eyebrow">Patient hands</span><span className="serif mt-2 block text-[22px] text-[#f1e9d8]">The details matter.</span>
                   </figcaption>
@@ -243,7 +243,7 @@ function App() {
           <div className="absolute -right-20 top-[-135px] h-[420px] w-[420px] rounded-full border border-[#d4a5a5]/10" />
           <div className="absolute -right-5 top-[-80px] h-[300px] w-[300px] rounded-full border border-[#d4a5a5]/10" />
           <div className="reveal relative mx-auto grid max-w-[1400px] gap-8 px-5 py-20 sm:px-8 sm:py-24 lg:grid-cols-[1fr_auto] lg:items-center lg:px-14">
-            <div><p className="eyebrow">Time well spent</p><p className="serif mt-5 max-w-[780px] text-[clamp(2.3rem,5vw,4.6rem)] leading-[1.06] text-[#eee7d9]">“You’re not just getting a trim.<br className="hidden sm:block" /> You’re getting <em className="text-[#e4b7c5]">looked after.</em>”</p></div>
+            <div><p className="eyebrow">Luxury Beauty</p><p className="serif mt-5 max-w-[780px] text-[clamp(2.3rem,5vw,4.6rem)] leading-[1.06] text-[#eee7d9]">“You’re not just getting a trim.<br className="hidden sm:block" /> You’re getting <em className="text-[#e4b7c5]">looked after.</em>”</p></div>
             <a className="btn-outline w-fit" data-testid="link-review-visit" href="#contact">Come see for yourself <ArrowUpRight size={14} /></a>
           </div>
         </section>
